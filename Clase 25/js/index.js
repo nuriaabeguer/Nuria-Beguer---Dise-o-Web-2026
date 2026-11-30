@@ -15,3 +15,7 @@ console.warn("Cuidao")
 
 /* Hace referencia al archivo HTML. Con esto estaría entrando dentro de un h1 -> style para modificar sus propiedades. Si es propiedad no lleva () va el simbolo = */
 document.getElementById("algo").style = 'color:red;'
+
+
+/* Las palabras clave aparecen en lila */
+let
