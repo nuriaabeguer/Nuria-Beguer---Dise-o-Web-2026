@@ -19,3 +19,5 @@ document.getElementById("algo").style = 'color:red;'
 
 /* Las palabras clave aparecen en lila */
 let
+
+/* Los numeros o las operaciones matematicas se escriben sin "" a diferencia de los string -> Las cadenas de texto*/
