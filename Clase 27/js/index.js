@@ -71,9 +71,11 @@ let apellido /* No necesito declararlo, puede ser una variable vacía */
 - String -> Cadena de texto. Requiere comillas simples '' , dobles "" . Con tilde oberta `` es un string diferente y más versatil -> TEMPLATE STRING
 - Number -> Un número. No requiere comillas. Permite hacer matemáticas.
 - Boolean -> True / False. No requiere comillas.
+
 - Undefined -> La propia consola lo da como valor, es una respuesta para valores que no estan definidos.
 - Null -> Para que una variable no quede vacia
-- NaN -> Cuando se itenta usar algo que no es un numero como si fuera un numero. Es un dato de error */
+- NaN -> Cuando se itenta usar algo que no es un numero como si fuera un numero. Es un dato de error 
+*/
 
 
 const NOMBRES = 'Daniel'
@@ -99,7 +101,21 @@ console.log(age)
 
 
 
-/********** ARITMÉTRICOS ***********/
+/********** OPERADORES ***********/
+
+/*
+    +
+    -
+    *
+    /
+    %
+    ++ -> Operador de incremento
+    --
+    = -> Operador de asignación
+    +=
+    -=
+*/
+
 
 age++
 console.log(age)
@@ -124,3 +140,27 @@ console.log(age)
 
 age/=5
 console.log(age)
+
+
+
+
+/********** OPERADORES DE COMPARACIÓN ***********/
+
+/* Siempre van a devolver TRUE o FALSE */
+
+/*
+Hay 2 maneras de compromar:
+- Igual -> 5 == "5" //true -> es igual
+- Estrictamente iguales -> 5 === "5" //false -> no es estrictamente igual
+
+Para preguntar en negativo (como el ≠):
+5 != "5" //false -> es igual
+5 !== "7" //true -> no es estrictamente igual
+
+Mayor que -> 5 > 7 // false
+Menor que -> 5 < 7 // true
+
+Mayor o igual que -> 5 <= 5 //true
+Menor o igual que -> 5 >= 5 //true
+ */
+
