@@ -30,7 +30,7 @@ let niñoBueno = true
 if (!niñoBueno){
     console.log('Santa Claus is comming')
 } else {
-    console.log('Nasty List')
+    console.log('Naughty List')
 }
 
 
@@ -66,4 +66,4 @@ if (edad < 18 ) {
     console.log('Prehistórico')
 }
 
-window.alert('Alerta')
+
