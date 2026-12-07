@@ -59,3 +59,13 @@ function changeColor() {
     
 }
 
+
+
+
+let chooseColor = document.getElementById('choose-color')
+let applyButto = document.getElementById('apply')
+let title = document.getElementById('title')
+
+applyButton.addEventListener('click', () => {
+    title.style.color = chooseColor.value
+})
