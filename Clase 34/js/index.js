@@ -49,12 +49,17 @@ let imageInput = document.getElementById('image-url')
 let uploadButton = document.getElementById('upload')
 let galleryGrid = document.getElementById('gallery-grid')
 
-let gallery = [] // Array vacia, para ue detecte que es unn array y poder usar los metodos del array, como push. 
+//let gallery = [] // Array vacia, para ue detecte que es unn array y poder usar los metodos del array, como push. 
+
+//let gallery = JSON.parse(localStorage.getItem('saved-gallery')) ? JSON.parse(localStorage.getItem('saved-gallery')) : [] //Es un if corto
+let gallery = JSON.parse(localStorage.getItem('saved-gallery')) || [] //Es un if todavia más corto
+createGallery() 
 
 uploadButton.addEventListener('click', (e) => {
     e.preventDefault()
     if (imageInput.value != '') {
         gallery.push(imageInput.value)
+        localStorage.setItem('saved-gallery', JSON.stringify(gallery))
         createGallery()
     } else {
         alert('Eres bobo o que?')
@@ -66,9 +71,9 @@ function createGallery() {
     gallery.forEach((image) => {
         let newImage = document.createElement('li')
         newImage.classList.add('gallery-grid__image')
-        newImage.innerHTML = `
-            <img src="${image}">
-        `
+        newImage.innerHTML = `<img src="${image}">`
         galleryGrid.appendChild(newImage)
     })
 }
+
+
